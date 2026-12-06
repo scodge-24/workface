@@ -664,16 +664,16 @@ export const register: Register = (on, options) => {
     // A second press takes the ask back, as a second omit press restores.
     const ask = (key: string, heading: string, body: string) =>
       void update($, asked, now =>
-        now?.key === key
+        now?.ref === key
           ? null
-          : { key, text: `The owner points at this part of the workface (${wf.path}, section "${heading.slice(3)}"):\n${body}` },
+          : { ref: key, text: `The owner points at this part of the workface (${wf.path}, section "${heading.slice(3)}"):\n${body}` },
       )
     const askButton = (key: string, heading: string, body: string) => (
       <Button
         key={`a:${key}`}
         plain
-        dimColor={pending?.key !== key}
-        label={pending?.key === key ? '✓' : '?'}
+        dimColor={pending?.ref !== key}
+        label={pending?.ref === key ? '✓' : '?'}
         onPress={() => ask(key, heading, body)}
       />
     )

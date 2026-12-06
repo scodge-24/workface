@@ -1,5 +1,5 @@
 export type View = 'workface' | 'preview' | 'tranches'
-export type Ask = { key: string; text: string }
+export type Ask = { ref: string; text: string }
 
 declare module 'claude-code' {
   interface PluginState {

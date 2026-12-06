@@ -1,2 +1,6 @@
 # Engine-written on every load
 .claude-plugin/types/
+
+# Local agent instructions and repo rules: kept out of the published plugin
+AGENTS.md
+.claude/

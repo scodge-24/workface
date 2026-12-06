@@ -205,5 +205,3 @@ claude plugin test .
 tsc -p .            # once `claude --plugin-dir .` has loaded it (the engine writes .claude-plugin/types/)
 claude --plugin-dir .
 ```
-
-See `.claude/CLAUDE.md` for the repository's conventions and `.claude/rules/` for what cost time before.
